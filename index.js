@@ -3,7 +3,7 @@
  * A presentation layer for TT's native Persona Management.
  * Keep every TT persona node, event handler, filter and save routine intact.
  */
-const VERSION = '1.0.7';
+const VERSION = '1.0.8';
 const STYLE_CLASS = 'dw2pa-active';
 const SETTINGS_ID = 'dw2pa-settings';
 const SETTINGS_TOGGLE_ID = 'dw2pa-settings-toggle';
@@ -489,7 +489,7 @@ function mountSettings() {
     const name = document.createElement('div');
     name.className = 'dw2pa-settings-title';
     const title = document.createElement('b');
-    title.textContent = 'DW2 · Persona Atelier';
+    title.textContent = '✧ DW2 · Persona Atelier';
     const byline = document.createElement('span');
     byline.textContent = 'S.A. · DW2';
     name.append(title, byline);
